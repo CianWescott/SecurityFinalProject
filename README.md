@@ -1,8 +1,3 @@
-## GOALS:
-If you're reading this, I'm going to take the chance to learn a few things with this project.
-1. Full security testing and knowledge of my application. (Something, I'm not super well-versed in. I have the fundamentals.)
-2. Proper Git workflow including no lazy messages and branches. 
-
 ## STACK:
 This project uses the suggested Python Flask stack.
 
@@ -11,82 +6,11 @@ There are some unimplemented pages including for user creation. I ran out of tim
 User creation can be perfomed directly through the database outside of the application instead only. 
 It's also not very pretty (no CSS).
 
-
-## TODO CHECKLIST:
-- [x] 3-5 related tables including users table
-- [x] At least one table with restricted access only certain roles can change
-- [x] Fun with this part
-- [x] At least one user-input feature, output page, db writing
-- [x] Using SQLAlchemy query to avoid SQL Injection Attacks
-- [x] Input validation (order status)
-- [x] Output encoding
-- [x] No hardcoded credentials (besides test seed scripts)
-- [x] Github repository secret for database password with GitHub Actions
-- [x] Authentication that handles password safely (bcrypt hashing)
-- [x] Safe error handling that does not reveal infrastructure (including password errors)
-- [x] No direct database exposure
-- [x] Admin locked account creation
-- [x] Enforce NIST SP 800-63B and input validation for password/username
-- [x] Authentication logging
-- [x] Access control layer with multiple enforced roles (ADMIN, WAREHOUSE_STAFF, MANAGER)
-- [x] Principle of least privilege
-
-
-- [x] Logout button
-- [x] env.example and env error handling
-- [x] Database population for USERS, PRODUCTS, ORDERS, ORDERS_ITEMS
-- [x] Order viewing and editing
-- [x] User table permissions and implementation
-- [x] Database setup scripts
-
-### ROLES & PERMISSIONS:
-* ADMIN -> User creation, User deletion, Role changes, View orders
-* WAREHOUSE STAFF -> Change low-level order status, View orders
-* MANAGER -> Change all order status (including confirm), view orders
-
-### NIST SP 800-63B:
-- [x] passwords between 15 and 64 characters
-- [x] accept all printing ASCII, space character, and Unicode characters
-- [x] Secure transfer
-- [x] rate limiting
-- [x] blocklist
-
-### TESTING (Logs/Screenshots)
-- [x] Testing with sqlmap and OWASP ZAP
-- [x] GitLeaks
-- [x] Bandit
-- [x] One SQL injection attempt
-- [x] One auth test for a failed login with generic error
-- [x] One privilege escalation attempt
-- [x] Verification the database account is restricted (action outside privileges)
-
-### README
-- [x] Start-up instructions
-- [x] Required software and versions
-- [x] Setup scripts
-- [x] Env setting
-- [x] Application start
-- [x] requirements.txt confirmed
-- [x] AI chat logs and reflection 
-
-
-### BONUS
-- [x] CSRF Protection
-- [x] Segregation of duties
-- [x] Session hardening
-- [x] Brute-force protection (Technically this was required though?)
-
-
 ## OTHER SOURCES:
 https://www.youtube.com/watch?v=71EU8gnZqZQ
 https://www.youtube.com/watch?v=ACJk_9rTM1A
 
-
-
-
-
 # Start-up instructions
-
 These commands were made for CachyOS/Arch, if you're using another operating system, some of them will be different.
 
 ## Prequisites
